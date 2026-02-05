@@ -1,0 +1,163 @@
+
+<?php
+/*
+Template Name: Investissements et valeurs mobilières
+*/
+get_header();
+?>
+
+<div class="banner banner-static">
+	<div class="banner-cpn">
+		<div class="container">
+			<div class="content row">
+				<div class="banner-text">
+					<h1 class="page-title">Investissements et valeurs mobilières</h1>
+					<p>Portefeuilles diversifiés, profil de risque et aide à la décision.</p>
+				</div>
+				<div class="page-breadcrumb">
+					<ul class="breadcrumb">
+						<li><a href="<?php echo esc_url(home_url('/')); ?>">Accueil</a></li>
+						<li><a href="<?php echo esc_url( get_permalink( get_page_by_path( 'financial_strategies' ) ) ); ?>">Services</a></li>
+						<li class="active"><span>Investissements et valeurs mobilières</span></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="banner-bg imagebg">
+		<img src="<?php echo get_template_directory_uri(); ?>/image/banner-inside-b.jpg" alt="" />
+	</div>
+</div>
+
+<div class="section section-contents section-pad">
+	<div class="container">
+		<div class="content row">
+			<h2 class="heading-lg">Investissements et valeurs mobilières</h2>
+			<p><img src="<?php echo get_template_directory_uri(); ?>/image/photo-sm-j.jpg" alt="" class="alignright col-md-4 no-round">Nous concevons des portefeuilles diversifiés alignés sur vos objectifs et votre tolérance au risque. Notre démarche combine recherche, discipline et suivi régulier pour des décisions éclairées et mesurables.</p>
+			<p>Avec une approche rigoureuse du profil de risque, nous équilibrons rendement et volatilité pour bâtir des stratégies adaptées au long terme.</p>
+			<p>Nos recommandations sont pédagogiques et actionnables afin de vous aider à décider avec confiance.</p>
+		</div>
+	</div>
+</div>
+
+<div class="section section-contents section-pad bg-light">
+	<div class="container">
+		<div class="content row">
+			<div class="content-box">
+				<h4><img class="alignright no-resize" src="<?php echo get_template_directory_uri(); ?>/image/graph-a.png" alt="" width="120" height="120">Portefeuilles diversifiés</h4>
+				<p>Construction de portefeuilles multi-actifs, répartition par classes d’actifs et rééquilibrages disciplinés pour une création de valeur durable.</p>
+			</div>
+			<div class="content-box">
+				<h4><img class="alignright no-resize" src="<?php echo get_template_directory_uri(); ?>/image/graph-b.png" alt="" width="120" height="120">Profil de risque</h4>
+				<p>Évaluation structurée de votre tolérance et capacité au risque afin d’ajuster l’exposition et la volatilité attendue.</p>
+			</div>
+			<div class="content-box">
+				<h4><img class="alignright no-resize" src="<?php echo get_template_directory_uri(); ?>/image/graph-c.png" alt="" width="120" height="120">Aide à la décision</h4>
+				<p>Indicateurs clairs, rapports synthétiques et points de suivi pour décider avec confiance à chaque étape.</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="call-action cta-small bg-primary">
+	<div class="cta-block">
+		<div class="container">
+			<div class="content row">
+				<div class="cta-sameline">
+					<h4>Besoin d’un accompagnement professionnel pour vos investissements ?</h4>
+					<a class="btn" href="<?php echo esc_url( get_permalink( get_page_by_path( 'contact' ) ) ); ?>">Nous contacter</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="section section-services section-pad">
+	<div class="container">
+		<div class="content row">
+			<h2><img src="<?php echo get_template_directory_uri(); ?>/image/photo-sm-k.jpg" alt="" class="alignright col-md-4 no-round"> Un service client d’exception</h2>
+			<p>Des échanges clairs, des suivis réguliers et une pédagogie concrète pour vous aider à décider sereinement.</p>
+			<p>Nous coordonnons au besoin avec vos autres professionnels afin d’assurer la cohérence globale de vos décisions financières.</p>
+			<div class="clear"></div>
+			<div class="gaps size-xs"></div>
+			<div class="feature-intro">
+				<div class="row">
+					<div class="col-sm-4 res-s-bttm">
+						<div class="icon-box style-s1">
+							<em class="fa fa-bar-chart-o" aria-hidden="true"></em>
+						</div>
+						<h4>Portefeuilles diversifiés</h4>
+						<p>Répartition multi-actifs et rééquilibrages pour une trajectoire stable.</p>
+					</div>
+					<div class="col-sm-4 res-s-bttm">
+						<div class="icon-box style-s1">
+							<em class="fa fa-users" aria-hidden="true"></em>
+						</div>
+						<h4>Profil de risque</h4>
+						<p>Alignement précis de l’exposition avec votre tolérance au risque.</p>
+					</div>
+					<div class="col-sm-4">
+						<div class="icon-box style-s1">
+							<em class="fa fa-credit-card" aria-hidden="true"></em>
+						</div>
+						<h4>Aide à la décision</h4>
+						<p>Rapports synthétiques et indicateurs concrets pour arbitrer.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="section section-contents section-pad has-bg has-parallax light" style="background-image: url('<?php echo get_template_directory_uri(); ?>/image/plx-dark.jpg');">
+	<div class="container">
+		<div class="content row"> 
+			<h2>Nos services d’investissement comprennent :</h2>
+			<div class="row">
+				<div class="col-sm-5 res-m-bttm">
+					<p>Notre équipe met en œuvre une méthodologie éprouvée alliant recherche, discipline et transparence afin de protéger et développer votre patrimoine.</p>
+				</div>
+				<div class="col-sm-3 col-sm-offset-1 res-m-bttm-xs">
+					<ul class="list-style">
+						<li>Définir la stratégie d’investissement</li>
+						<li>Spécifier l’allocation cible</li>
+						<li>Mettre en place et rééquilibrer</li>
+						<li>Normes et contrôles de suivi</li>
+					</ul>
+				</div>
+				<div class="col-sm-3">
+					<ul class="list-style">
+						<li>Responsabilité financière</li>
+						<li>Qualité des placements</li>
+						<li>Valeur et durabilité</li>
+						<li>Exigence des standards</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="section section-logos section-pad-sm bg-light bdr-top">
+	<div class="container">
+		<div class="content row">
+			<!-- Client logos can be added here if needed -->
+		</div>
+	</div>    
+</div>
+
+<div class="call-action cta-small has-bg bg-primary" style="background-image: url('<?php echo get_template_directory_uri(); ?>/image/plx-cta.jpg');">
+	<div class="cta-block">
+		<div class="container">
+			<div class="content row">
+				<div class="cta-sameline">
+					<h2>Des questions ?</h2>
+					<p>Nous sommes là pour vous aider. Écrivez-nous ou appelez le +1 (123) 456-7890. Contactez nos experts en toute simplicité.</p>
+					<a class="btn btn-alt" href="<?php echo esc_url( get_permalink( get_page_by_path( 'contact' ) ) ); ?>">Nous contacter</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<?php get_footer(); ?>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<title>Rendez-vous | Finance Corp - Modèle de services financiers et de conseil aux entreprises</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="icon" href="image/favicon.png" type="image/png" sizes="16x16">
+	<link rel="stylesheet" type="text/css" href="css/vendor.bundle.css">
+	<link id="style-css" rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body class="site-body style-v1">
+	<!-- Header --> 
+	<header class="site-header header-s1 is-transparent is-sticky">
+		<!-- Topbar -->
+		<div class="topbar">
+			<div class="container">
+				<div class="row">
+					<div class="top-aside top-right clearfix">
+						<ul class="top-contact clearfix">
+							<li class="t-email t-email1">
+								<em class="fa fa-envelope-o" aria-hidden="true"></em>
+								<span><a href="#">contact@youremail.com</a></span>
+							</li>
+							<li class="t-phone t-phone1">
+								<em class="fa fa-phone" aria-hidden="true"></em>
+								<span>+123-456-789</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- #end Topbar -->
+		<!-- Navbar -->
+		<div class="navbar navbar-primary">
+			<div class="container">
+				<!-- Logo -->
+				<a class="navbar-brand" href="./">
+					<img class="logo logo-dark" alt="" src="image/logo.png" srcset="image/logo2x.png 2x">
+					<img class="logo logo-light" alt="" src="image/logo-light.png" srcset="image/logo-light2x.png 2x">
+				</a>
+				<!-- #end Logo -->
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#mainnav" aria-expanded="false">
+						<span class="sr-only">Menu</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<!-- Q-Button for Mobile -->
+					<div class="quote-btn"><a class="btn" href="get-a-quote.html">Se connecter</a></div>
+				</div>
+				<!-- MainNav -->
+				<nav class="navbar-collapse collapse" id="mainnav">
+					<ul class="nav navbar-nav">
+						<li class="dropdown active"><a href="index.html">Accueil</a>
+						</li>
+						<li class="dropdown"><a href="about-us.html">À propos <b class="caret"></b></a>
+						</li>
+						<li class="dropdown">
+							<a href="financial_strategies.html" class="dropdown-toggle">Services <b class="caret"></b></a>
+							<ul class="dropdown-menu">
+								<li><a href="financial_strategies.html">Stratégies financières intégrées</a></li>
+								<li><a href="invenstments.html">Investissements valeurs mobilières</a></li>
+								<li><a href="insurance.html">Assurances de personnes</a></li>
+								<li><a href="grou_insurance.html">Assurances et rentes collectives</a></li>
+								<li><a href="bank_account.html">Comptes banques</a></li>
+							</ul>
+						</li>
+						<li><a href="testimonial.html">Ressources/Blogue</a></li>
+						<li><a href="rendez-vous.html">Rendez-vous</a></li>
+						<li><a href="legal_notice.html">Mentions légales</a></li>
+						<li class="quote-btn"><a class="btn" href="contact.html">Contact</a></li>
+					</ul>
+				</nav>     
+				<!-- #end MainNav -->
+			</div>
+		</div>
+		<!-- #end Navbar -->
+		<!-- Banner/Static -->
+		<div class="banner banner-static">
+			<div class="banner-cpn">
+				<div class="container">
+					<div class="content row">
+					
+						<div class="banner-text">
+							<h1 class="page-title">Prendre rendez-vous</h1>
+							<p>Planifiez une consultation avec nos experts financiers</p>                        
+						</div>
+						<div class="page-breadcrumb">
+							<ul class="breadcrumb">
+								<li><a href="index.html">Accueil</a></li>
+								<li class="active"><span>Rendez-vous</span></li>
+							</ul>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+			<div class="banner-bg imagebg">
+				<img src="image/banner-contact.jpg" alt="" />
+			</div>
+		</div>
+		<!-- #end Banner/Static -->
+	</header>
+	<!-- End Header -->
+	<!-- Content -->
+	<div class="section section-contents section-contact section-pad">
+		<div class="container">
+			<div class="content row">
+
+				<h2 class="heading-lg">Prendre rendez-vous</h2>
+				<div class="contact-content row">
+					<div class="drop-message col-md-7 res-m-bttm">
+						<h3>Formulaire guidé sur les besoins</h3>
+						<p>Parlez-nous de vos besoins et objectifs financiers. Nous vous aiderons à trouver la solution adéquate.</p>
+						<form id="appointment-request" class="form-quote" action="form/quote-request.php" method="post">
+								<div class="form-group row">
+									<div class="form-field col-md-6 form-m-bttm">
+										<input name="appointment-name" type="text" placeholder="Nom complet *" class="form-control required">
+									</div>
+									<div class="form-field col-md-6">
+										<input name="appointment-email" type="email" placeholder="Courriel *" class="form-control required email">
+									</div>
+								</div>
+								<div class="form-group row">
+									<div class="form-field col-md-6 form-m-bttm">
+										<input name="appointment-phone" type="text" placeholder="Numéro de téléphone *" class="form-control required">
+									</div>
+									<div class="form-field col-md-6">
+										<input name="appointment-date" type="date" placeholder="Date préférée" class="form-control required">
+									</div>
+								</div>
+								<h4>Type de consultation</h4>
+								<div class="form-group row">
+									<div class="form-field col-md-12">
+										<select name="appointment-type" class="form-control required">
+											<option value="">Sélectionner le type de consultation *</option>
+											<option value="initial">Consultation initiale (60 min)</option>
+											<option value="discovery">Appel découverte (15 minutes)</option>
+											<option value="follow-up">Rencontre de suivi (30 min)</option>
+											<option value="late-night">Session en soirée (après 18 h)</option>
+										</select>
+									</div>
+								</div>
+								<h4>Domaines d'intérêt</h4>
+								<div class="form-group row">
+									<ul class="form-field clearfix">
+										<li class="col-sm-6"><input type="checkbox" name="appointment-interest[]" value="Financial Planning"> <span> Planification financière</span></li>
+										<li class="col-sm-6"><input type="checkbox" name="appointment-interest[]" value="Investment Strategy"> <span> Stratégie d'investissement</span></li>
+									</ul>
+									<ul class="form-field clearfix">
+										<li class="col-sm-6"><input type="checkbox" name="appointment-interest[]" value="Insurance"> <span> Solutions d'assurance</span></li>
+										<li class="col-sm-6"><input type="checkbox" name="appointment-interest[]" value="Retirement"> <span> Planification de la retraite</span></li>
+									</ul>
+									<ul class="form-field clearfix">
+										<li class="col-sm-6"><input type="checkbox" name="appointment-interest[]" value="Tax Planning"> <span> Planification fiscale</span></li>
+										<li class="col-sm-6"><input type="checkbox" name="appointment-interest[]" value="Other"> <span> Autres services</span></li>
+									</ul>
+								</div>
+								<div class="form-group row">
+									<div class="form-field col-md-6">
+										<p>Créneau horaire préféré</p>
+										<select name="appointment-time" class="form-control">
+											<option value="">Sélectionner un créneau</option>
+											<option value="09am-10am">09:00 - 10:00</option>
+											<option value="10am-11am">10:00 - 11:00</option>
+											<option value="11am-12pm">11:00 - 12:00</option>
+											<option value="01pm-02pm">13:00 - 14:00</option>
+											<option value="02pm-03pm">14:00 - 15:00</option>
+											<option value="03pm-04pm">15:00 - 16:00</option>
+											<option value="late-night">Soirée (après 18 h)</option>
+										</select>
+									</div>
+									<div class="form-field col-md-6">
+										<p>Préférence de rencontre</p>
+										<select name="appointment-format" class="form-control">
+											<option value="">Sélectionner le format</option>
+											<option value="in-person">Rencontre en personne</option>
+											<option value="video-call">Appel vidéo</option>
+											<option value="phone-call">Appel téléphonique</option>
+										</select>
+									</div>
+								</div>
+								<div class="form-group row">
+									<div class="form-field col-md-12">
+										<textarea name="appointment-message" placeholder="Parlez-nous de vos objectifs financiers et de vos questions spécifiques *" class="txtarea form-control required"></textarea>
+									</div>
+								</div>
+								<input type="text" class="hidden" name="form-anti-honeypot" value="">
+								<button type="submit" class="btn">Prendre rendez-vous</button>
+								<div class="form-results"></div>
+							</form>
+					</div>
+					<div class="contact-details col-md-4 col-md-offset-1">
+						<h4>Options de planification rapide</h4>
+						<div class="content-box">
+							<h5><em class="fa fa-calendar" aria-hidden="true"></em> Calendrier intégré</h5>
+							<p>Consultez nos disponibilités en temps réel et réservez instantanément via notre calendrier intégré.</p>
+							<a href="#" class="btn btn-alt">Voir le calendrier</a>
+						</div>
+						<div class="gaps size-sm"></div>
+						<div class="content-box">
+							<h5><em class="fa fa-phone" aria-hidden="true"></em> Appel découverte de 15 minutes</h5>
+							<p>Vous ne savez pas par où commencer&nbsp;? Réservez un appel découverte pour discuter de vos besoins.</p>
+							<a href="#" class="btn btn-alt">Réserver un appel découverte</a>
+						</div>
+						<div class="gaps size-sm"></div>
+						<div class="content-box">
+							<h5><em class="fa fa-moon-o" aria-hidden="true"></em> Planification en soirée (module tardif automatisé)</h5>
+							<p>Nous proposons une planification automatisée en soirée pour les clients aux horaires chargés.</p>
+							<p><strong>Disponible&nbsp;:</strong> 18 h - 21 h<br>Lundi - Jeudi</p>
+						</div>
+						<div class="gaps size-sm"></div>
+						<ul class="contact-list">
+							<li><em class="fa fa-clock-o" aria-hidden="true"></em>
+								<span><strong>Heures d'ouverture&nbsp;:</strong><br>Lun - Ven&nbsp;: 9 h - 18 h<br>Soir&nbsp;: sur rendez-vous</span>
+							</li>
+							<li><em class="fa fa-phone" aria-hidden="true"></em>
+								<span>Ligne directe&nbsp;: (123) 1234 5678<br>
+								Numéro gratuit&nbsp;: (123) 4567 8910</span>
+							</li>
+							<li><em class="fa fa-envelope" aria-hidden="true"></em>
+								<span>Courriel&nbsp;: <a href="#">appointments@financecorp.com</a></span>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</div>
+	<!-- End Content -->
+
+	<!-- Call Action -->
+	<div class="call-action cta-small has-bg bg-primary" style="background-image: url('image/plx-cta.jpg');">
+		<div class="cta-block">
+			<div class="container">
+				<div class="content row">
+
+					<div class="cta-sameline">
+						<h2>Vous préférez parler maintenant&nbsp;?</h2>
+						<p>Notre équipe est disponible pour répondre à vos questions. Appelez-nous au +012-345-6789 ou envoyez-nous un message.</p>
+						<a class="btn btn-alt" href="contact.html">Nous contacter</a>
+					</div>
+
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- End Section -->
+
+	<!-- Footer Widget-->
+	<div class="footer-widget style-v2 section-pad-md">
+		<div class="container">
+			<div class="row">
+
+				<div class="widget-row row">
+					<div class="footer-col col-md-3 col-sm-6 res-m-bttm">
+						<!-- Each Widget -->
+						<div class="wgs wgs-footer wgs-text">
+							<div class="wgs-content">
+								<p><img src="image/logo.png" srcset="image/logo2x.png 2x" alt=""></p>
+								<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusan tiudo lorem quveniamv eniam laud accusan tiud. Voluptatem accusan tiudo lorem quveniamv eniam laud accusan tiud.</p>
+							</div>
+						</div>
+						<!-- End Widget -->
+					</div>
+					<div class="footer-col col-md-3 col-sm-6 col-md-offset-1 res-m-bttm">
+						<!-- Each Widget -->
+						<div class="wgs wgs-footer wgs-menu">
+							<h5 class="wgs-title">Nos services</h5>
+							<div class="wgs-content">
+								<ul class="menu">
+									<li><a href="#">Conseil</a></li>
+									<li><a href="#">Audit</a></li>
+									<li><a href="#">Consultant</a></li>
+									<li><a href="#">Assurance</a></li>
+									<li><a href="#">Fonds</a></li>
+								</ul>
+							</div>
+						</div>
+						<!-- End Widget -->
+					</div>
+					<div class="footer-col col-md-2 col-sm-6 res-m-bttm">
+						<!-- Each Widget -->
+						<div class="wgs wgs-footer wgs-menu">
+							<h5 class="wgs-title">Liens rapides</h5>
+							<div class="wgs-content">
+								<ul class="menu">
+									<li><a href="#">Accueil</a></li>
+									<li><a href="#">À propos</a></li>
+									<li><a href="#">Blogue</a></li>
+									<li><a href="#">Experts</a></li>
+									<li><a href="#">Nous contacter</a></li>
+								</ul>
+							</div>
+						</div>
+						<!-- End Widget -->
+					</div>
+
+					<div class="footer-col col-md-3 col-sm-6">
+						<!-- Each Widget -->
+						<div class="wgs wgs-footer">
+							<h5 class="wgs-title">Nous contacter</h5>
+							<div class="wgs-content">
+								<p>
+									1234 Sed spiciatis Route <br>
+									Atero eos, D58 8975, États-Unis.</p>
+								<p><span>Numéro gratuit</span>&nbsp;: (1-800) 234 5678<br>
+									<span>Téléphone</span>&nbsp;: (123) 1234 5678</p>
+								<ul class="social">
+									<li><a href="#"><em class="fa fa-facebook" aria-hidden="true"></em></a></li>
+									<li><a href="#"><em class="fa fa-twitter" aria-hidden="true"></em></a></li>
+									<li><a href="#"><em class="fa fa-linkedin" aria-hidden="true"></em></a></li>
+								</ul>
+							</div>
+						</div>
+						<!-- End Widget -->
+					</div>
+
+				</div><!-- Widget Row -->
+
+			</div>
+		</div>
+	</div>
+	<!-- End Footer Widget -->
+
+	<!-- Copyright -->
+	<div class="copyright style-v2">
+		<div class="container">
+			<div class="row">
+			
+				<div class="row">
+					<div class="site-copy col-sm-7">
+						<p>&copy; 2017 Finance Corp. <a href="#">Politique</a></p>
+					</div>
+					<div class="site-by col-sm-5 al-right">
+						<p>Modèle réalisé par <a href="http://softnio.com/" target="_blank">Softnio.</a></p>
+					</div>
+				</div>
+				 				
+			</div>
+		</div>
+	</div>
+	<!-- End Copyright -->
+
+	<!-- JavaScript Bundle -->
+	<script src="js/jquery.bundle.js"></script>
+	<!-- Theme Script init() -->
+	<script src="js/script.js"></script>
+	<!-- End script -->
+</body>
+</html>

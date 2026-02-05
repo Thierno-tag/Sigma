@@ -1,0 +1,37 @@
+/* Custom overrides for 5-pillar layout */
+@media (min-width: 992px) {
+  .feature-service-row.pillars-5 .pillar-col {
+    width: 20% !important; /* override Bootstrap's 25% */
+    float: left; /* maintain gutters from .row */
+  }
+  
+  .feature-service-row.pillars-5 .feature {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .feature-service-row.pillars-5 .feature a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .feature-service-row.pillars-5 .feature .fbox-photo {
+    flex-shrink: 0;
+    margin-top: 0 !important;
+  }
+  
+  .feature-service-row.pillars-5 .feature .fbox-photo img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .feature-service-row.pillars-5 .feature .fbox-over {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+  }
+}

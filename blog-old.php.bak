@@ -1,0 +1,163 @@
+
+<?php
+/*
+Template Name: Blog / Ressources
+*/
+get_header();
+
+// Get ACF fields
+$breadcrumb = get_field('blog_breadcrumb');
+$articles = get_field('blog_articles');
+$testimonials = get_field('blog_testimonials');
+$sidebar = get_field('blog_sidebar');
+$cta = get_field('blog_cta');
+?>
+
+<div class="banner banner-static">
+	<div class="banner-cpn">
+		<div class="container">
+			<div class="content row">
+				<div class="banner-text">
+				<h1 class="page-title"><?php echo esc_html($breadcrumb['title'] ?? 'Ressources / Blogue (Éducation clientèle)'); ?></h1>
+				<p><?php echo esc_html($breadcrumb['description'] ?? 'Aligné avec l\'objectif de contenu éducatif et professionnel.'); ?></p>                        
+			</div>
+			<div class="page-breadcrumb">
+				<ul class="breadcrumb">
+					<li><a href="<?php echo esc_url(home_url('/')); ?>"><?php echo esc_html($breadcrumb['home'] ?? 'Accueil'); ?></a></li>
+					<?php if (!empty($breadcrumb['parent'])) : ?>
+						<li><a href="<?php echo esc_url( get_permalink( get_page_by_path( 'about-us' ) ) ); ?>"><?php echo esc_html($breadcrumb['parent']); ?></a></li>
+					<?php endif; ?>
+					<li class="active"><span><?php echo esc_html($breadcrumb['active'] ?? 'Blogue'); ?></span></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="banner-bg imagebg">
+		<?php 
+		$banner_bg = $breadcrumb['background_image'] ?? get_template_directory_uri() . '/image/banner-inside-a.jpg';
+		?>
+		<img src="<?php echo esc_url($banner_bg); ?>" alt="" />
+	</div>
+</div>
+
+<div class="section section-contents section-pad">
+	<div class="container">
+		<div class="row">
+			<div class="wide-md">
+				<div class="row">
+					<div class="col-md-8 col-lg-9">
+						<div class="blog-grid row">
+							<article class="col-sm-6 col-xs-12 res-m-bttm">
+								<div class="panel panel-default">
+									<div class="panel-image">
+										<a href="#"><img class="img-responsive img-shadow" src="<?php echo get_template_directory_uri(); ?>/image/photo-sm-a.jpg" alt=""></a>
+									</div>
+									<div class="panel-body">
+										<h3 id="articles">Articles simples &amp; pédagogiques</h3>
+										<p>Des contenus courts pour comprendre l’essentiel et passer à l’action : comptes bancaires, budgets, placements et fiscalité expliqués simplement.</p>
+									</div>
+								</div>
+							</article>
+							<article class="col-sm-6 col-xs-12 res-m-bttm">
+								<div class="panel panel-default">
+									<div class="panel-image">
+										<a href="#"><img class="img-responsive img-shadow" src="<?php echo get_template_directory_uri(); ?>/image/photo-sm-b.jpg" alt=""></a>
+									</div>
+									<div class="panel-body">
+										<h3 id="conseils">Conseils stratégiques</h3>
+										<p>Des recommandations concrètes pour optimiser vos comptes, vos investissements et votre planification successorale, avec une approche pragmatique et mesurable.</p>
+									</div>
+								</div>
+							</article>
+							<article class="col-sm-6 col-xs-12 res-m-bttm">
+								<div class="panel panel-default">
+									<div class="panel-image">
+										<a href="#"><img class="img-responsive img-shadow" src="<?php echo get_template_directory_uri(); ?>/image/photo-sm-c.jpg" alt=""></a>
+									</div>
+									<div class="panel-body">
+										<h3 id="demystification">Démystification des concepts financiers</h3>
+										<p>Liquidité, risque, rendement, diversification : nous vulgarisons les notions clés pour vous aider à décider en confiance.</p>
+									</div>
+								</div>
+							</article>
+						</div>
+
+						<div class="testimonials testimonials-list res-m-bttm">
+							<div class="panel panel-default">
+								<div class="panel-body">
+									<h3>Témoignages clients (confiance sociale)</h3>
+									<div class="quotes">
+										<div class="quotes-text">
+											<p><i>« Une équipe à l’écoute qui vulgarise très bien les enjeux financiers. J’ai pu structurer ma planification en toute confiance. »</i></p>
+										</div>
+										<div class="profile">
+											<h5>Jean Dupont</h5>
+											<h6>PDG, Société ABC</h6>
+										</div>
+									</div>
+									<div class="quotes">
+										<div class="quotes-text">
+											<p><i>« Des conseils clairs et pragmatiques, avec un vrai suivi au fil des décisions. »</i></p>
+										</div>
+										<div class="profile">
+											<h5>Marie Lavoie</h5>
+											<h6>Directrice financière</h6>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4 col-lg-3">
+						<aside class="sidebar">
+							<div class="wgs wgs-content">
+							<h4><?php echo esc_html($sidebar['form_title'] ?? 'Formulaire client — Proximité du site'); ?></h4>
+							<p><?php echo esc_html($sidebar['form_text'] ?? 'Partagez vos besoins et objectifs via notre formulaire pour être recontacté rapidement par un conseiller.'); ?></p>
+							<p><a href="<?php echo esc_url($sidebar['form_button_link'] ?? get_permalink( get_page_by_path( 'rendez-vous' ) )); ?>" class="btn btn-outline"><?php echo esc_html($sidebar['form_button_text'] ?? 'Remplir le formulaire'); ?></a></p>
+						</div>
+						<div class="wgs wgs-menu">
+							<h5 class="wgs-title"><?php echo esc_html($sidebar['menu_title'] ?? 'Sommaire'); ?></h5>
+							<div class="wgs-content">
+								<ul class="menu">
+									<?php 
+									if (!empty($articles['items'])) :
+										foreach ($articles['items'] as $article) :
+											if (!empty($article['anchor'])) :
+									?>
+										<li><a href="#<?php echo esc_attr($article['anchor']); ?>"><?php echo esc_html($article['title']); ?></a></li>
+									<?php 
+											endif;
+										endforeach;
+									endif;
+									?>
+									</ul>
+								</div>
+							</div>
+						</aside>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<?php 
+$cta_bg = $cta['bg_image'] ?? get_template_directory_uri() . '/image/plx-cta.jpg';
+$cta_link = $cta['button_link'] ?? get_permalink( get_page_by_path( 'contact' ) );
+?>
+<div class="call-action cta-small has-bg bg-primary" style="background-image: url('<?php echo esc_url($cta_bg); ?>');">
+	<div class="cta-block">
+		<div class="container">
+			<div class="content row">
+				<div class="cta-sameline">
+					<h2><?php echo esc_html($cta['title'] ?? 'Une question ?'); ?></h2>
+					<p><?php echo esc_html($cta['text'] ?? 'Nous sommes là pour vous aider.'); ?></p>
+					<a class="btn btn-alt" href="<?php echo esc_url($cta_link); ?>"><?php echo esc_html($cta['button_text'] ?? 'Nous contacter'); ?></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<?php get_footer(); ?>

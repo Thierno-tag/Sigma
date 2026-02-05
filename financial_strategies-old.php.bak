@@ -1,0 +1,158 @@
+<?php
+/*
+Template Name: Stratégies financières intégrées
+*/
+get_header();
+
+// Get ACF fields
+$breadcrumb = get_field('financial_breadcrumb');
+$services = get_field('financial_services');
+$cta = get_field('financial_cta');
+?>
+
+<!-- Banner/Static -->
+<div class="banner banner-static">
+	<div class="banner-cpn">
+		<div class="container">
+			<div class="content row">
+				<div class="banner-text">
+					<h1 class="page-title"><?php echo esc_html($breadcrumb['title'] ?? 'Stratégies financières intégrées'); ?></h1>
+					<p><?php echo esc_html($breadcrumb['subtitle'] ?? 'Diagnostic & planification, vision à long terme et gestion structurée.'); ?></p>
+				</div>
+				<div class="page-breadcrumb">
+					<ul class="breadcrumb">
+						<li><a href="<?php echo esc_url( home_url('/') ); ?>"><?php echo esc_html($breadcrumb['home'] ?? 'Accueil'); ?></a></li>
+						<li class="active"><span><?php echo esc_html($breadcrumb['active'] ?? 'Services'); ?></span></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="banner-bg imagebg">
+		<?php 
+		$banner_bg = $breadcrumb['background_image'] ?? get_template_directory_uri() . '/image/banner-inside-a.jpg';
+		?>
+		<img src="<?php echo esc_url($banner_bg); ?>" alt="" />
+	</div>
+</div>
+<!-- #end Banner/Static -->
+
+<!-- Service Section -->
+<div class="section section-services section-pad">
+	<div class="container">
+		<div class="content row">
+			<div class="wide-md center">
+				<h2 class="heading-lead"><?php echo esc_html($services['section_title'] ?? 'Stratégies financières intégrées'); ?></h2>
+				<p><?php echo esc_html($services['section_subtitle'] ?? 'Diagnostic & planification • Vision à long terme • Gestion de patrimoine structurée.'); ?></p>
+			</div>
+			<!-- Feature Row  -->
+			<div class="feature-row feature-service-row row">
+				<div class="col-md-4 col-sm-6 even first">
+					<div class="feature boxed">
+						<a href="#">
+							<div class="fbox-photo">
+								<img src="<?php echo esc_url( get_template_directory_uri() ); ?>/image/photo-sm-a.jpg" alt="">
+							</div>
+						</a>
+						<div class="fbox-content">
+							<h3 class="lead"><a href="#">Diagnostic &amp; planification</a></h3>
+							<p>Analyse de votre situation et plan d’action priorisé.</p>
+							<p><a href="#" class="btn-link link-arrow-sm">En savoir plus</a></p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-6 odd">
+					<div class="feature boxed">
+						<a href="#">
+							<div class="fbox-photo">
+								<img src="<?php echo esc_url( get_template_directory_uri() ); ?>/image/photo-sm-b.jpg" alt="">
+							</div>
+						</a>
+						<div class="fbox-content">
+							<h3 class="lead"><a href="#">Vision à long terme</a></h3>
+							<p>Objectifs pluriannuels, étapes clés et discipline d’exécution.</p>
+							<p><a href="#" class="btn-link link-arrow-sm">En savoir plus</a></p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-6 even">
+					<div class="feature boxed">
+						<a href="#">
+							<div class="fbox-photo">
+								<img src="<?php echo esc_url( get_template_directory_uri() ); ?>/image/photo-sm-c.jpg" alt="">
+							</div>
+						</a>
+						<div class="fbox-content">
+							<h3 class="lead"><a href="#">Gestion de patrimoine structurée</a></h3>
+							<p>Allocation, gestion des risques et suivi mesurable.</p>
+							<p><a href="#" class="btn-link link-arrow-sm">En savoir plus</a></p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-6 odd first">
+					<div class="feature boxed">
+						<a href="#">
+							<div class="fbox-photo">
+								<img src="<?php echo esc_url( get_template_directory_uri() ); ?>/image/photo-sm-d.jpg" alt="">
+							</div>
+						</a>
+						<div class="fbox-content">
+							<h3 class="lead"><a href="#">Conseil en assurances</a></h3>
+							<p>Couvertures adaptées et optimisation de la protection personnelle.</p>
+							<p><a href="#" class="btn-link link-arrow-sm">En savoir plus</a></p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-6 odd">
+					<div class="feature boxed">
+						<a href="#">
+							<div class="fbox-photo">
+								<img src="<?php echo esc_url( get_template_directory_uri() ); ?>/image/photo-sm-e.jpg" alt="">
+							</div>
+						</a>
+						<div class="fbox-content">
+							<h3 class="lead"><a href="#">Optimisation fiscale</a></h3>
+							<p>Structuration fiscale et coordination avec vos professionnels.</p>
+							<p><a href="#" class="btn-link link-arrow-sm">En savoir plus</a></p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-6 odd">
+					<div class="feature boxed">
+						<a href="#">
+							<div class="fbox-photo">
+								<img src="<?php echo esc_url( get_template_directory_uri() ); ?>/image/photo-sm-f.jpg" alt="">
+							</div>
+						</a>
+						<div class="fbox-content">
+							<h3 class="lead"><a href="#">Audit d’entreprise</a></h3>
+							<p>Revue indépendante des processus et recommandations pragmatiques.</p>
+							<p><a href="#" class="btn-link link-arrow-sm">En savoir plus</a></p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Feture Row  #end -->
+		</div>
+	</div>
+	<!-- End Section -->
+</div>
+
+<!-- Call Action -->
+<div class="call-action cta-small has-bg bg-primary" style="background-image: url('<?php echo esc_url($cta['background_image'] ?? get_template_directory_uri() . '/image/plx-cta.jpg'); ?>');">
+	<div class="cta-block">
+		<div class="container">
+			<div class="content row">
+				<div class="cta-sameline">
+					<h2><?php echo esc_html($cta['title'] ?? 'Des questions ?'); ?></h2>
+					<p><?php echo esc_html($cta['text'] ?? 'Nous sommes là pour vous aider. Écrivez-nous ou appelez le +1 (123) 456-7890. Contactez nos experts en toute simplicité.'); ?></p>
+					<a class="btn btn-alt" href="<?php echo esc_url($cta['button_link'] ?? 'contact.html'); ?>"><?php echo esc_html($cta['button_text'] ?? 'Nous contacter'); ?></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- End Section -->
+
+<?php get_footer();
+
